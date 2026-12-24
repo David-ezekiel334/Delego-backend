@@ -804,9 +804,6 @@ importers:
       bcryptjs:
         specifier: ^3.0.3
         version: 3.0.3
-      graphql:
-        specifier: ^16.11.0
-        version: 16.15.0
     devDependencies:
       '@types/bcryptjs':
         specifier: ^3.0.0
